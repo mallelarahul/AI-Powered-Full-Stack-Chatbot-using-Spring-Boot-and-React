@@ -1,4 +1,4 @@
-# spring-boot-ai-chatbot
+# AI-Powered-Full-Stack-Chatbot-using-Spring-Boot-and-React
 Your friendly personal assistant powered by OpenAI
 
 Here’s a detailed README file template for your project. This template covers the main aspects of your project, including an overview, installation steps, usage instructions, and more. You can customize it further according to your project’s specifics.
@@ -26,13 +26,6 @@ Here’s a quick demo of how the project works:
 
 ![Project Screenshot](./chatbot-ui-screenshot.png)
 
-### Video Example
-
-Watch the demo video:
-
-![Watch the video](./chatbot.gif.gif)
-
-
 ## Tech Stack
 
 - **Backend**: 
@@ -49,21 +42,12 @@ Watch the demo video:
   - Docker
   - Docker Compose
 
-## Prerequisites
-
-Before you begin, ensure you have the following installed on your machine:
-
-- [Docker](https://www.docker.com/products/docker-desktop)
-- [Docker Compose](https://docs.docker.com/compose/install/)
-- [Java 17](https://adoptopenjdk.net/) (if running the Spring Boot app locally)
-- [Node.js](https://nodejs.org/) and [npm](https://www.npmjs.com/) (if running the React app locally)
-
 ## Getting Started
 
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/vikasrajputin/spring-ai-chatbot.git
+git clone https://github.com/mallelarahul/AI-Powered-Full-Stack-Chatbot-using-Spring-Boot-and-React
 cd spring-ai-chatbot
 ```
 
@@ -172,24 +156,3 @@ The backend provides the following key API endpoints:
 - The Spring Boot backend is located in the `spring-boot-ai-chatbot/` directory.
 - You can customize the AI responses by modifying the services and controllers in the `src/main/java` directory.
 - Update the Spring AI configuration in the `application.yml` file.
-
-## Deployment
-
-### Docker Deployment on Local
-
-To deploy the application to a local environment, you can use the Docker images built with the provided Dockerfiles.
-
-1. **Build the Docker images**:
-
-    ```bash
-    docker-compose build
-    ```
-
-### Manual Deployment (Without Docker)
-
-- **Backend**: Deploy the Spring Boot jar to a server or cloud service (e.g., AWS EC2, Heroku).
-- **Frontend**: Build the React app (`npm run build`) and serve it using a web server (e.g., Nginx, Apache).
-
-## License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for more information.
